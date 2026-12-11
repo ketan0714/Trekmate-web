@@ -15,7 +15,7 @@ function App() {
 
   return(
     <>
-    <BrowserRouter basename="/TrekMate">
+    <BrowserRouter>
       <Navbar/>
         <Routes>
           <Route path="/" element={<Home />}></Route>

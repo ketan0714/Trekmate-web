@@ -5,7 +5,8 @@ import "./Admin.css";
 import authFetch from "../services/authFetch";
 import ProtectedRoute from "../Component/ProtectedRoute";
 
-const API_URL = "http://localhost:3000/api/treks";
+const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:3000";
+const API_URL = `${API_BASE}/api/treks`;
 
 const EMPTY_FORM = {
   name: "",

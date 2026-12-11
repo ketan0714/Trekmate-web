@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./Auth.css";
 
+const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:3000";
+
 export default function Register() {
   const navigate = useNavigate();
   const [error, setError] = useState("");
@@ -15,7 +17,7 @@ export default function Register() {
     setSubmitting(true);
 
     try {
-      const response = await fetch("http://localhost:3000/api/auth/register", {
+      	const response = await fetch(`${API_BASE}/api/auth/register`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

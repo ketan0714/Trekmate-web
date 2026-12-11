@@ -18,6 +18,9 @@ const trekPhotos = {
 };
 
 
+const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:3000";
+
+
 function Explore() {
 
   const [search, setSearch] = useState('');
@@ -33,7 +36,7 @@ function Explore() {
 
     async function loadTreks() {
       try {
-        const response = await authFetch("http://localhost:3000/api/treks", {
+        const response = await authFetch(`${API_BASE}/api/treks`, {
           signal: controller.signal,
         });
 

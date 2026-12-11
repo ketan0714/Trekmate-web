@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: trekmate-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: trek123
+      POSTGRES_DB: trekmate_db
+    ports:
+      - "127.0.0.1:5435:5432"
+    volumes:
+      - trekmate_pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d trekmate_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  trekmate_pgdata:

@@ -1,0 +1,71 @@
+.hero {
+    width: 100%;
+    min-height: 85vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: white;
+}
+
+.hero-overlay {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.15));
+}
+
+.hero-content {
+    width: 100%;
+    text-align: center;
+}
+
+.hero-tagline {
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 5px;
+
+}
+
+.hero-content h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(48px, 7vw, 88px);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 0.9;
+    margin-bottom: 300px;
+}
+
+.adventure-text {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-style: italic;
+    text-transform: uppercase;
+    color: #d6e8c5;
+    letter-spacing: 2px;
+}
+
+
+.hero-description {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: px;
+}
+
+.hero-btn {
+   padding: 14px 28px;
+    border: none;
+    border-radius: 8px;
+    background-color: #7f8a0b;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+}
+
+.hero-btn:hover {
+    background-color: #14532d;
+}

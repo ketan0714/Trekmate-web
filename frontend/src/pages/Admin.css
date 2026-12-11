@@ -1,0 +1,195 @@
+.admin-page {
+  width: 100%;
+  max-width: 960px;
+  margin-inline: auto;
+  padding: clamp(1.5rem, 5vw, 3rem) 1rem;
+  text-align: left;
+}
+
+.admin-page h1 {
+  margin: 0 0 1.5rem;
+  color: #173a2c;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 750;
+  line-height: 1.1;
+}
+
+.admin-stat {
+  max-width: 280px;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 1rem;
+  background: #173a2c;
+  color: #fff;
+}
+
+.admin-stat h2 {
+  margin: 0;
+  color: #d8ecb5;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.admin-total {
+  margin: 0.4rem 0 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 750;
+  line-height: 1.15;
+}
+
+.admin-form-card {
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid #dce5da;
+  border-radius: 1rem;
+  background: #fff;
+  color: #173a2c;
+  box-shadow: 0 6px 24px rgb(23 58 44 / 8%);
+}
+
+.admin-form-card h2 {
+  margin: 0 0 1.25rem;
+  color: inherit;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.25rem;
+}
+
+.admin-form label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.admin-form :is(input, select, textarea) {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid #b8c9bd;
+  border-radius: 0.5rem;
+  background: #f8faf7;
+  color: #173a2c;
+  font: inherit;
+  font-weight: 400;
+}
+
+.admin-form textarea {
+  resize: vertical;
+}
+
+.admin-form .admin-full-width,
+.admin-form > button,
+.admin-form > p {
+  grid-column: 1 / -1;
+}
+
+.admin-form button {
+  justify-self: start;
+  padding: 0.75rem 1.25rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: #245c43;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-form button:hover:enabled {
+  background: #173a2c;
+}
+
+.admin-form button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.admin-form :is(input, select, textarea, button):focus-visible {
+  outline: 2px solid #245c43;
+  outline-offset: 2px;
+}
+
+.admin-form > p {
+  margin: 0;
+  padding: 0.65rem 0.8rem;
+  border-radius: 0.5rem;
+}
+
+.admin-form [role="alert"] {
+  background: #fff0ef;
+  color: #8a241b;
+}
+
+.admin-form [role="status"] {
+  background: #eaf5eb;
+  color: #21543a;
+}
+
+@media (max-width: 600px) {
+  .admin-form {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-form button {
+    justify-self: stretch;
+  }
+}
+
+.admin-trek-list {
+  margin-top: 1.5rem;
+}
+
+.admin-trek-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem 0;
+  border-top: 1px solid #dce5da;
+}
+
+.admin-trek-row h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+}
+
+.admin-trek-row p {
+  margin: 0;
+  color: #4b5c54;
+}
+
+.admin-trek-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.admin-trek-actions button {
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #b8c9bd;
+  border-radius: 0.5rem;
+  background: #f8faf7;
+  color: #173a2c;
+  font: inherit;
+  cursor: pointer;
+}
+
+.admin-trek-actions button:last-child,
+.admin-error {
+  color: #8a241b;
+}
+
+.admin-trek-actions button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.admin-success {
+  color: #21543a;
+}

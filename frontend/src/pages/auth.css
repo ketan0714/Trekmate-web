@@ -1,0 +1,109 @@
+.login-page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 460px;
+  margin: clamp(2rem, 7vw, 4rem) auto;
+  padding: clamp(1.25rem, 5vw, 2.25rem);
+  border: 1px solid #dce5da;
+  border-radius: 1.25rem;
+  background: #fff;
+  color: #173a2c;
+  text-align: left;
+  box-shadow: 0 12px 32px rgb(23 58 44 / 10%);
+}
+
+.login-page h1 {
+  margin: 0 0 1.5rem;
+  color: inherit;
+  font-size: clamp(1.75rem, 5vw, 2.25rem);
+  font-weight: 750;
+  line-height: 1.15;
+}
+
+.login-page form {
+  display: grid;
+  gap: 1rem;
+}
+
+.login-page label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.login-page input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border: 1px solid #b8c9bd;
+  border-radius: 0.55rem;
+  background: #f8faf7;
+  color: #173a2c;
+  font: inherit;
+  font-weight: 400;
+}
+
+.login-page button {
+  min-height: 46px;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 0.55rem;
+  background: #245c43;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.login-page button:hover:enabled {
+  background: #173a2c;
+}
+
+.login-page button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.login-page :is(input, button, a):focus-visible {
+  outline: 2px solid #245c43;
+  outline-offset: 3px;
+}
+
+.login-page form + p {
+  margin: 1.25rem 0 0;
+  color: #4b5c54;
+  font-size: 0.95rem;
+}
+
+.login-page a {
+  color: #245c43;
+  font-weight: 700;
+  text-underline-offset: 0.2em;
+}
+
+.login-page [role="alert"],
+.login-page [role="status"] {
+  margin: 0;
+  padding: 0.75rem 0.85rem;
+  border-radius: 0.55rem;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.login-page [role="alert"] {
+  background: #fff0ef;
+  color: #8a241b;
+}
+
+.login-page [role="status"] {
+  margin-bottom: 1rem;
+  background: #eaf5eb;
+  color: #21543a;
+}
+
+@media (max-width: 520px) {
+  .login-page {
+    width: calc(100% - 2rem);
+  }
+}
